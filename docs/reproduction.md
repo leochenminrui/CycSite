@@ -15,12 +15,10 @@ computation revision, Python/platform information, completion counts, and
 SHA-256 hashes of the data, fixed partitions, and required result tables.
 The documentation update preserves those scientific inputs and results.
 
-The current archive contains a 30-seed benchmark and subsequent sensitivity
-analyses. The [Research Square preprint v1](https://doi.org/10.21203/rs.3.rs-9541490/v1)
-describes an earlier analysis version; its headline values must not be
-substituted for the archived multi-seed estimates. Journal acceptance is the
-paper's publication status, not a claim that this archive exactly matches a
-publisher-hosted version of record.
+The [published article](https://doi.org/10.1186/s13321-026-01315-1) reports the
+30-seed primary benchmark summarized in the README. The
+[Research Square preprint v1](https://doi.org/10.21203/rs.3.rs-9541490/v1)
+describes an earlier analysis.
 
 Useful reference files are:
 

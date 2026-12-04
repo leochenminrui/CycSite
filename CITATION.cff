@@ -1,8 +1,7 @@
 cff-version: 1.2.0
 message: >-
   If you use CycSite, please cite the accompanying paper in preferred-citation
-  and report the repository commit used. The DOI identifies preprint v1;
-  the manuscript is accepted in Journal of Cheminformatics.
+  and report the repository commit used.
 title: CycSite
 type: software
 authors:
@@ -21,7 +20,7 @@ keywords:
   - site-conditioned modeling
 preferred-citation:
   type: article
-  title: Site-Conditioned Edit Chemistry for Cyclic Peptide Permeability Modeling
+  title: Site-conditioned edit chemistry for cyclic peptide permeability modeling
   authors:
     - family-names: Chen
       given-names: Minrui
@@ -34,8 +33,9 @@ preferred-citation:
     - family-names: Saigo
       given-names: Hiroto
   year: 2026
-  month: 5
-  journal: Research Square
-  doi: 10.21203/rs.3.rs-9541490/v1
-  url: https://doi.org/10.21203/rs.3.rs-9541490/v1
-  notes: Preprint v1. Accepted in Journal of Cheminformatics.
+  month: 12
+  journal: Journal of Cheminformatics
+  volume: 18
+  start: 200
+  doi: 10.1186/s13321-026-01315-1
+  url: https://doi.org/10.1186/s13321-026-01315-1

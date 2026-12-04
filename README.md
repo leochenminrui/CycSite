@@ -9,9 +9,9 @@ descriptor framework. Use it to construct site-aware features, compare molecular
 representations on fixed PAMPA partitions, and examine how the conclusions change
 under sequence, temporal, and peptide-family shifts.
 
-The accompanying paper, **Site-Conditioned Edit Chemistry for Cyclic Peptide
-Permeability Modeling**, is accepted in *Journal of Cheminformatics*.
-[Read the preprint](https://doi.org/10.21203/rs.3.rs-9541490/v1) ·
+**Paper.** [Site-conditioned edit chemistry for cyclic peptide permeability modeling](https://link.springer.com/article/10.1186/s13321-026-01315-1).
+Published 3 December 2026 in *Journal of Cheminformatics*, volume 18, article 200.
+
 [Reproduction guide](docs/reproduction.md) · [Data and terms](docs/data.md) ·
 [Citation](#citation)
 
@@ -32,13 +32,13 @@ R² values:
 | Chemistry + Site (A+B) | 0.444 | 0.131 |
 | Chemistry + Site + Context (A+B+C) | 0.453 | 0.143 |
 
-These results show a modest site-aware improvement within the random-split
-setting and substantially lower performance under sequence shift. The strict
-component split keeps related sequences together and has a small held-out set
-(97 test records). Values above summarize the current repository's 30-seed
-archive; the linked preprint v1 describes an earlier analysis version. See
-[the reproduction guide](docs/reproduction.md#reference-results) for intervals,
-split definitions, and the exact archived source revision.
+On the fixed random split, adding Site to Chemistry improved mean test R² across
+30 matched optimization seeds (paired ΔR² = 0.018, Holm-adjusted *p* = 0.0012).
+The strict sequence-component split held out 97 test records. On that split,
+the estimated gain was larger but more uncertain (ΔR² = 0.057, Holm-adjusted
+*p* = 0.079). The paper also reports how the gain varied with record selection
+and positional encoding. See the [reproduction guide](docs/reproduction.md#reference-results)
+for intervals, split definitions, and the archived source revision.
 
 ## Quick start
 
@@ -100,26 +100,25 @@ separate from the quick start. The guide also records a
 
 ## Citation
 
-If you use CycSite's method, code, or results, please cite the accompanying paper:
+If you use CycSite's method, code, or results, please cite the published article.
 
-> Chen, M., Zou, G., Chen, M., Song, B., and Saigo, H. (2026).
-> *Site-Conditioned Edit Chemistry for Cyclic Peptide Permeability Modeling*.
-> Research Square, preprint v1. https://doi.org/10.21203/rs.3.rs-9541490/v1.
-> Accepted in *Journal of Cheminformatics*.
+> Minrui Chen, Guanjie Zou, Minqi Chen, Bowen Song, and Hiroto Saigo (2026).
+> Site-conditioned edit chemistry for cyclic peptide permeability modeling.
+> *Journal of Cheminformatics*, **18**, article 200. [DOI: 10.1186/s13321-026-01315-1](https://doi.org/10.1186/s13321-026-01315-1)
 
-The DOI currently provided here identifies the preprint. Cite the journal version
-when its publication metadata become available. For computational reproducibility,
-also report the repository commit used (`git rev-parse HEAD`).
+For computational reproducibility, also report the repository commit used
+(`git rev-parse HEAD`).
 
 ```bibtex
-@misc{chen2026cycsite,
+@article{chen2026cycsite,
   author = {Chen, Minrui and Zou, Guanjie and Chen, Minqi and Song, Bowen and Saigo, Hiroto},
-  title = {Site-Conditioned Edit Chemistry for Cyclic Peptide Permeability Modeling},
+  title = {Site-conditioned edit chemistry for cyclic peptide permeability modeling},
+  journal = {Journal of Cheminformatics},
   year = {2026},
-  publisher = {Research Square},
-  doi = {10.21203/rs.3.rs-9541490/v1},
-  url = {https://doi.org/10.21203/rs.3.rs-9541490/v1},
-  note = {Preprint v1. Accepted in Journal of Cheminformatics}
+  volume = {18},
+  pages = {200},
+  doi = {10.1186/s13321-026-01315-1},
+  url = {https://doi.org/10.1186/s13321-026-01315-1}
 }
 ```
 
